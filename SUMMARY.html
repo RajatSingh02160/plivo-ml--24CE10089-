@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Plivo LLM Assignment Summary</title>
+<style>
+body{
+font-family:Arial;
+margin:40px;
+line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<h1>LLM Speedrun Summary</h1>
+
+<h2>Best Configuration</h2>
+
+<ul>
+<li>Embedding Dimension : 192</li>
+<li>Layers : 4</li>
+<li>Heads : 4</li>
+<li>Dropout : 0.0</li>
+<li>Optimizer : Adam</li>
+</ul>
+
+<h2>Results</h2>
+
+<p><b>Baseline BPB :</b> 2.3718</p>
+
+<p><b>Final BPB :</b> 2.3472</p>
+
+<h2>Summary</h2>
+
+<p>
+Several controlled experiments were performed to improve the baseline GPT implementation.
+Training strategy modifications such as optimizer changes, learning-rate scheduling,
+gradient clipping and dropout did not improve performance.
+Increasing model capacity by raising the embedding dimension from 160 to 192 while
+remaining under the parameter budget produced the best validation score.
+</p>
+
+</body>
+</html>
